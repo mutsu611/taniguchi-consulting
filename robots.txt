@@ -1,4 +1,20 @@
+# 検索エンジン・AIアシスタントを含む、すべてのロボットに公開しています。
 User-agent: *
+Allow: /
+
+# AI検索・AIアシスタント
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://mt-consult.info/sitemap.xml
