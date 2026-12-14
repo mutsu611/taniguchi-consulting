@@ -19,7 +19,7 @@
 ## ページ
 
 - [トップ](https://mt-consult.info/)：事務所の紹介、サービスの概要、選ばれる理由
-- [プロフィール・サービス](https://mt-consult.info/profile.html)：谷口睦の経歴・得意分野と、提供サービスの詳細
-- [事例・支援実績](https://mt-consult.info/cases.html)：製造業・福祉介護・運送業でのノーコード開発やAI活用による業務改善の事例
-- [お知らせ](https://mt-consult.info/news.html)：事務所からのお知らせ
-- [お問い合わせ](https://mt-consult.info/contact.html)：経営相談・創業相談・ノーコード/AI活用相談の受付フォーム
+- [プロフィール・サービス](https://mt-consult.info/profile)：谷口睦の経歴・得意分野と、提供サービスの詳細
+- [事例・支援実績](https://mt-consult.info/cases)：製造業・福祉介護・運送業でのノーコード開発やAI活用による業務改善の事例
+- [お知らせ](https://mt-consult.info/news)：事務所からのお知らせ
+- [お問い合わせ](https://mt-consult.info/contact)：経営相談・創業相談・ノーコード/AI活用相談の受付フォーム
